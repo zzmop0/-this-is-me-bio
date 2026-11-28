@@ -14,3 +14,59 @@ html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font
 .social-links{display:grid;gap:8px}.social-link{display:flex;align-items:center;gap:12px;padding:12px 13px;border:1px solid rgba(255,255,255,.09);border-radius:13px;text-decoration:none;color:#eee8fa;background:rgba(255,255,255,.035);font-size:12px;transition:.2s}.social-link:hover{transform:translateX(3px);border-color:rgba(211,180,255,.4);background:rgba(190,160,255,.1)}.social-link>svg:first-child{width:17px;height:17px;color:#d6b8ff}.social-link .link-arrow{width:14px;margin-left:auto;color:#8f83a8}footer{display:flex;justify-content:center;align-items:center;gap:5px;color:#887f9e;font:10px 'Nunito',sans-serif;margin-top:22px}.footer-heart{width:12px;height:12px;color:#f3a8d7}
 .edit-panel{width:min(100%,360px);position:fixed;z-index:5;right:20px;top:84px;bottom:18px;overflow:auto;padding:23px;border:1px solid var(--line);border-radius:23px;background:rgba(25,19,43,.97);backdrop-filter:blur(20px);box-shadow:0 20px 70px #0008;transform:translateX(calc(100% + 35px));opacity:0;transition:.28s}.edit-panel.open{transform:translateX(0);opacity:1}.edit-header{display:flex;align-items:center;justify-content:space-between}.edit-header h2{font-size:20px;font-weight:500;margin:0}.edit-header .eyebrow{margin-bottom:3px}.edit-note,.small-help{font-size:11px;color:#a99fbe;line-height:1.7}.edit-panel label{display:block;font-size:12px;color:#e8def8;margin:14px 0}.edit-panel input:not([type=file]),.edit-panel textarea{display:block;width:100%;margin-top:7px;padding:11px 12px;color:white;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:11px;outline:none;font:12px 'Kanit',sans-serif}.edit-panel input:focus,.edit-panel textarea:focus{border-color:#c5a9ff}.edit-panel input::placeholder{color:#827895}.upload-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.upload-box{border:1px dashed rgba(211,180,255,.4);border-radius:13px;padding:14px 8px;text-align:center;cursor:pointer;background:rgba(255,255,255,.035)}.upload-box svg{display:block;margin:0 auto 7px;color:#d7baff}.upload-box span,.upload-box small{display:block}.upload-box span{font-size:11px}.upload-box small{font-size:9px;color:#9c91b0;margin-top:3px}.upload-box input{width:100%;font-size:9px;margin-top:8px;color:#aaa}.file-line{display:flex!important;align-items:center;justify-content:space-between;gap:8px}.file-line span{display:flex;align-items:center;gap:7px}.file-line input{width:155px;font-size:10px}.edit-divider{height:1px;background:var(--line);margin:20px 0}.edit-panel h3{font-size:14px;font-weight:500;margin:0 0 5px}.save-button,.reset-button{width:100%;border:0;border-radius:12px;padding:12px;cursor:pointer;font:500 12px 'Kanit',sans-serif}.save-button{display:flex;justify-content:center;align-items:center;gap:7px;background:linear-gradient(100deg,#c0a2ff,#f1b4dc);color:#251934;margin-top:19px}.save-button svg{width:15px}.reset-button{background:transparent;color:#a99fbe;margin-top:7px}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:11px 17px;border:1px solid var(--line);border-radius:99px;background:#251d38;color:#fff;font-size:12px;transition:.25s;z-index:9}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:600px){.topbar{height:62px;padding:0 18px}.page-shell{margin:16px auto 35px;padding:0 13px}.profile-card{padding:31px 17px 20px;border-radius:25px}.avatar-wrap{width:104px;height:104px}h1{font-size:26px}.music-panel,.links-section{padding:16px 14px}.edit-panel{top:10px;right:10px;bottom:10px;width:calc(100% - 20px);max-width:none}.ambient{opacity:.15}}
+
+/* ✨ Transparent Glass Theme */
+
+.background {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(12, 9, 24, .38),
+      rgba(35, 19, 54, .38)
+    ),
+    url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1800&auto=format&fit=crop')
+    center / cover;
+}
+
+.background:after {
+  background: radial-gradient(
+    ellipse at 50% 20%,
+    transparent 0%,
+    rgba(10, 7, 20, .25) 80%
+  );
+}
+
+.profile-card {
+  background: rgba(30, 22, 48, .24);
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid rgba(255,255,255,.20);
+}
+
+.music-panel,
+.links-section {
+  background: rgba(255,255,255,.055);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,.15);
+}
+
+.social-link {
+  background: rgba(255,255,255,.045);
+  border-color: rgba(255,255,255,.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.mini-tags span,
+.icon-button {
+  background: rgba(255,255,255,.07);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.edit-panel {
+  background: rgba(25,19,43,.78);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
